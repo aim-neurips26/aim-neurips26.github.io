@@ -713,3 +713,5 @@ li { margin-bottom: 0.4rem; }
   .people-grid-speakers { grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); }
   .people-grid-speakers .person-photo { width: 128px; height: 128px; }
 }
+
+.person-bio { font-size: 0.8rem; color: var(--gray-500); line-height: 1.45; margin: 0.5rem 0 0; text-align: left; }
